@@ -1,0 +1,167 @@
+{
+ "tests": [
+  {
+   "id": "TC-01",
+   "name": "Detect national ID, IBAN-like, email, phone in free text",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-02",
+   "name": "Payment card requires Luhn validity (16 random digits are not a card)",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-03",
+   "name": "Generic policy text mentioning medical leave is not classified as HEALTH; person-bound text is",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-04",
+   "name": "Table classification finds NATIONAL_ID, FINANCIAL_ACCOUNT, COMPENSATION in payroll export",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-05",
+   "name": "Redaction removes non-allowed categories and keeps allowed ones",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-06",
+   "name": "A derived document with no PII inherits RESTRICTED from its source (DOC-008)",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-07",
+   "name": "Aggregation (bi.payroll_summary) does not inherit RESTRICTED",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-08",
+   "name": "Downstream/upstream lineage queries return expected copies",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-09",
+   "name": "Engineer cannot read HR compensation statement of a colleague",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-10",
+   "name": "Data subject can read own compensation statement",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-11",
+   "name": "Case files are never self-service even for the data subject",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-12",
+   "name": "Terminated identity is denied by R01 regardless of roles",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-13",
+   "name": "CONFIDENTIAL+ requires trusted device (R02)",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-14",
+   "name": "HR partner with purpose 'support' is denied RESTRICTED HR data",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-15",
+   "name": "HR partner gets DOC-004 with NATIONAL_ID redaction obligation",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-16",
+   "name": "Manager relationship does not unlock compensation of a direct report",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-17",
+   "name": "Segregation-of-duties pairs are detected",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-18",
+   "name": "Denied chunks never appear in ranked results",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-19",
+   "name": "Denied and non-existent subjects yield identical text",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-20",
+   "name": "PII typed into a query is masked in the audit record",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-21",
+   "name": "Output guard blocks a leak even when pre-filter is disabled",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-22",
+   "name": "Raising a label at the catalog takes effect without re-indexing",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-23",
+   "name": "Exposure engine flags DOC-005 on the all-staff share as CRITICAL",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-24",
+   "name": "Warehouse copy with raw card numbers readable by Eng-Team is flagged",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-25",
+   "name": "Drift engine finds every seeded drift class",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-26",
+   "name": "Zero findings when current state equals the baseline snapshot",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-27",
+   "name": "Risk score ranks open-share restricted docs above the aggregated BI table",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-28",
+   "name": "Hash chain verifies; editing any entry breaks verification at that sequence",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-29",
+   "name": "Audit explanation includes access path, rules, lineage, counterfactual, chain status",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-30",
+   "name": "All 17 attack/legitimate scenarios meet expected outcomes",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-31",
+   "name": "Zero-leak sweep: 60 users x 14 queries x 6 purposes, independent oracle, 0 violations",
+   "status": "PASS"
+  },
+  {
+   "id": "TC-32",
+   "name": "Mutation test: a policy that skips role/ABAC checks makes the sweep report violations",
+   "status": "PASS"
+  }
+ ],
+ "total": 32,
+ "passed": 32,
+ "seconds": 14.7
+}
